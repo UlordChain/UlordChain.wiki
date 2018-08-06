@@ -1,14 +1,15 @@
-Welcome to the UlordChain wiki! 
+![](https://upload-images.jianshu.io/upload_images/10254251-10114200bb897a7b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/700)
 
-# **什么是Ulord**
+* [What's Ulord?](https://github.com/UlordChain/UlordChain/wiki/What's-Ulord%3F)
 
-Ulord 是一条点对点的价值传递公链，通过搭建区块链底层架构和数字资源分发协议，支持第三方开发商在其开源协议之上构建自己的应用程序，与众多行业合作伙伴一起形成区块链技术与应用的完整生态。基于 Ulord 创建的各种规则和协议，嫁接包括文字、图片、音乐、视频、软件等在内的各类数字资源应用场景，为信息创造者与消费者提供直接的对接平台。
+## Getting Started
 
-Ulord 基金会注册在新加坡，是Ulord项目的运营主体，立志于运用区块链技术打造新一代的数字资源交互平台，Ulord基金会将规范管理Ulord项目的技术开发、应用对接、宣传推广等相关工作。
+* [Ubuntu](http)
+* [Center](http)
+* [Windows](http)
+* [Forker](http)
 
-团队汇聚了一大批由十余名博士领衔的高层次研发人才，拥有全面的区块链技术应用开发能力。技术开发团队成员有区块链、密码学、互联网信息安全、大数据、云计算、人工智能、金融、管理等多个领域背景的五十多名优秀程序员和算法工程师，顾问团队有顶尖的密码学、区块链领域科学家和行业专家、专业投资人，除此之外，团队还与加拿大温莎大学、国防科技大学、武汉大学、北京航空航天大学、中科院、华南理工大学等科研院所保持密切的合作关系。
+## Command
 
-# **Getting Started**
-
-# **command**
+* [Wallet](http)
 
