@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [Ubuntu](http)
-* [Center](http)
+* [Ucenter](http)
 * [Windows](http)
 * [Forker](http)
 
