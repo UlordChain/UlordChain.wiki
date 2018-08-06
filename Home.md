@@ -1,4 +1,3 @@
-# Home
 Welcome to the UlordChain wiki! 
 
 # **什么是Ulord**
