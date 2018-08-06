@@ -1,3 +1,7 @@
+
+
+
+
 **介绍**
 
 Ucenter服务器，是用于对主节点进行证书管理的服务器。主节点用户通过网站，在中心服务器注册为主节点；当节点启动时，或者主节点更新自己的主节点证书时，需要访问Ucenter，发送信息，然后下载自己的证书 或者更新ucenter 公钥。
@@ -26,33 +30,34 @@ ulordd节点启动，读配置文件 通过 配置文件\
 
 **Ucenter**   ulord_master **数据库说明**
 
-列名称        说明              备注                                 类型与默认值
+列名称--------说明--------------备注------------------------------------------类型与默认值
 
-addr          Ulord地址        锁定的押金的地址，此项必填             char(50)  DEFAULT NULL
+addr----------Ulord地址---------锁定的押金的地址，此项必填-------------char(50)  DEFAULT NULL
 
-amount        押金数额         10000，可以不用显示在注册界面，        bigint(20) DEFAULT 0
-                               由交易ID可确认   
+amount--------押金数额----------10000，可以不用显示在注册界面，--------bigint(20) DEFAULT 0\
+-------------------------------------由交易ID可确认   
              
-txid          Ulord交易ID      代表押金的那笔交易的交易ID，             char(100) DEFAULT NULL
-                               此项必填
+txid----------Ulord交易ID------代表押金的那笔交易的交易ID，------------------char(100) DEFAULT NULL\
+----------------------------------此项必填
 
-outid         交易index        代表押金的那笔交易的交易哪一笔输出，      int(4)DEFAULT 0
-                               此项必填 
+outid---------交易index--------代表押金的那笔交易的交易哪一笔输出，-----int(4)DEFAULT 0\
+----------------------------------此项必填 
 
-hostname      主机名称          主节点主机名，选填                      char(50)  DEFAULT NULL
+hostname------主机名称----------主节点主机名，选填---------------------char(50)  DEFAULT NULL
 
-ip            Ip地址            主节点公网IP，必填                      char(50)  DEFAULT NULL
+ip------------IP地址------------主节点公网IP，必填-----------------------------------char(50)  DEFAULT NULL
 
-validflag     有效标志位        0为无效标志，1为有效，不由用户填写        int(11)   DEFAULT 0
+validflag-----有效标志位---------0为无效标志，1为有效，不由用户填写-------int(11)   DEFAULT 0
 
-validdate     签证的有效期      validflag=1 有效 必填                   bigint(20)  DEFAULT 0
+validdate-----签证的有效期-------validflag=1 有效 必填-----------------------bigint(20)  DEFAULT 0
 
-certificate   证书             validflag=1 有效                        char(50)  DEFAULT NULL
+certificate---证书--------------validflag=1 有效---------------------------------char(50)  DEFAULT NULL
 
-revser1       保留                                                     char(50)   DEFAULT NULL
+revser1-------保留----------------------------------------------------------------char(50)   DEFAULT NULL
 
 
-签证的原始消息大于64byte   格式如下  "addr1 。validdate 。 ulord founder issue"
+签证的原始消息大于64byte.   格式如下  \
+"addr1 。validdate 。 ulord founder issue"
 
 | ulord_master | CREATE TABLE `ulord_master` (\
   `id_index` int(4) NOT NULL AUTO_INCREMENT,\
@@ -84,21 +89,21 @@ revser1       保留                                                     char(50
 
 **ulord_score  ulord分值表:**
 
-addr         Ulord地址         锁定的押金的地址，此项必填    char(50)  DEFAULT NULL
+addr ---------Ulord地址 ---------锁定的押金的地址，此项必填 -----char(50)  DEFAULT NULL
 
-uosname      uos链的名称       必填 用户发uos奖励           char(12)  DEFAULT NULL
+uosname ------uos链的名称 -------必填 用户发uos奖励 -------------char(12)  DEFAULT NULL
 
-uospubkey    uos链的个人公钥   必填用来验证用户签名的数据     char(50)  DEFAULT NULL
+uospubkey ----uos链的个人公钥 ----必填用来验证用户签名的数据 -----char(50)  DEFAULT NULL
 
-disksize     硬盘大小          可以不用显示在注册界面        int(11)   DEFAULT 0
+disksize -----硬盘大小 ----------可以不用显示在注册界面 ---------int(11)   DEFAULT 0
 
-netsize      网络带宽          可以不用显示在注册界面        int(11)   DEFAULT 0
+netsize ------网络带宽 ----------可以不用显示在注册界面 ---------int(11)   DEFAULT 0
 
-cpusize      CPU频率           可以不用显示在注册界面        int(11)   DEFAULT 0
+cpusize ------CPU频率 -----------可以不用显示在注册界面 --------int(11)   DEFAULT 0
 
-ramsize      内存大小          可以不用显示在注册界面        int(11)   DEFAULT 0
+ramsize ------内存大小 -----------可以不用显示在注册界面 --------int(11)   DEFAULT 0
 
-score        分数              可以不用显示在注册界面        int(11)   DEFAULT 0
+score --------分数 ---------------可以不用显示在注册界面 --------int(11)   DEFAULT 0
 
 
 | ulord_score | CREATE TABLE `ulord_score` (\
