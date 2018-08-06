@@ -1,9 +1,9 @@
 ## Getting Started
 
 * [Ubuntu](http)
-* [Ucenter](http)
+* [Centos](http)
 * [Windows](http)
-* [Forker](http)
+* [Docker](http)
 
 ## Command
 
