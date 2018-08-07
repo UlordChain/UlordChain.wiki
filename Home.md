@@ -4,10 +4,10 @@
 
 ## Getting Started
 
-* [Ubuntu](http)
-* [Centos](http)
-* [Windows](http)
-* [Docker](http)
+* [Ubuntu](https://github.com/UlordChain/UlordChain/wiki/Ubuntu)
+* [Centos](https://github.com/UlordChain/UlordChain/wiki/Centos)
+* [Windows](https://github.com/UlordChain/UlordChain/wiki/Windows)
+* [Docker](https://github.com/UlordChain/UlordChain/wiki/Docker)
 
 ## Command
 
