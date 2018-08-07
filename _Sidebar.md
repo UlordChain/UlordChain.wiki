@@ -7,4 +7,4 @@
 
 ## Command
 
-* [Wallet](http)
+* [Ulord command](https://github.com/UlordChain/UlordChain/wiki/Ulord-Rpc-Command-List)
