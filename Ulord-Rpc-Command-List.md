@@ -1,4 +1,4 @@
-### **== Claimtrie ==**\
+### **== Claimtrie ==**
 abandonclaim "txid" "ulordaddress" "amount"\
 abandonsupport "txid" "ulordaddress" "amount"\
 claimname "name" "value" amount\
@@ -17,7 +17,7 @@ supportclaim "name" "claimid" "amount"\
 updateclaim "txid" "value" amount
 
 
-### **== Addressindex ==**\
+### **== Addressindex ==**
 getaddressbalance\
 getaddressdeltas\
 getaddressmempool\
@@ -45,14 +45,14 @@ verifytxoutproof "proof"
 
 
 
-### **== Control ==**\
+### **== Control ==**
 debug ( 0|1|addrman|alert|bench|coindb|db|lock|rand|rpc|selectcoins|mempool|mempoolrej|net|proxy|prune|http|libevent|tor|zmq|dash|privatesend|instantsend|masternode|spork|keepass|mnpayments|gobject )\
 getinfo 					可以获得区块总高度\
 help ( "command" )\
 stop
 
 
-### **== Dash ==**\
+### **== Dash ==**
 getgovernanceinfo\
 getpoolinfo\
 getsuperblockbudget index\
@@ -86,13 +86,13 @@ spork <name> [<value>]\
 voteraw <masternode-tx-hash> <masternode-tx-index> <governance-hash> <vote-signal> [yes|no|abstain] <time> <vote-sig>
 
 
-### **== Generating ==**\
+### **== Generating ==**
 generate numblocks\
 getgenerate					判断是否在采矿\
 setgenerate generate ( genproclimit )
 
 
-### **== Mining ==**\
+### **== Mining ==**
 getblocktemplate ( "jsonrequestobject" )\
 getmininginfo					获得采矿信息\
 getnetworkhashps ( blocks height )\
@@ -100,7 +100,7 @@ prioritisetransaction <txid> <priority delta> <fee delta>\
 submitblock "hexdata" ( "jsonparametersobject" )
 
 
-### **== Network ==**\
+### **== Network ==**
 addnode "node" "add|remove|onetry"\
 clearbanned					清除listbanned\
 disconnectnode "node" \
@@ -115,7 +115,7 @@ setban "ip(/netmask)" "add|remove" (bantime) (absolute)\
 setnetworkactive true|false
 
 
-### **== Rawtransactions ==**\
+### **== Rawtransactions ==**
 createrawtransaction [{"txid":"id","vout":n},...] {"address":amount,"data":"hex",...} ( locktime )\
 decoderawtransaction "hexstring"\
 decodescript "hex"\
@@ -125,7 +125,7 @@ sendrawtransaction "hexstring" ( allowhighfees instantsend )\
 signrawtransaction "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] ["privatekey1",...] sighashtype )
 
 
-### **== Util ==**\
+### **== Util ==**
 createmultisig nrequired ["key",...]\
 estimatefee nblocks\
 estimatepriority nblocks\
@@ -135,7 +135,7 @@ validateaddress "dashaddress"\
 verifymessage "dashaddress" "signature" "message"
 
 
-### **== Wallet ==**\
+### **== Wallet ==**
 abandontransaction "txid"\
 addmultisigaddress nrequired ["key",...] ( "account" )\
 backupwallet "destination"\
