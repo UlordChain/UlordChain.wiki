@@ -1,7 +1,9 @@
 # Ulord Command Guide
 注意列示命令的地址不是正确的\
 命令参数说明：\
-addresses:值为钱包地址
+addresses:值为钱包地址\
+txid:交易编号\
+index:第index笔输出
 
 
 ### **== Claimtrie ==**
@@ -103,33 +105,83 @@ updateclaim "txid" "value" amount
 `wdb@ulord:~/UlordChain/src$ ./ulord-cli getblockcount`\
 `33494`
 
-5. getblockhash index
+5. getblockhash index 获取某区块的哈希
 
-6. getblockhashes timestamp
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getblockhash 1`\
+`0008c57c07d2ebc9ad93cb09b3bbd954f89fe197935a8442d858547e2981fbae`
 
-7. getblockheader "hash" ( verbose )
+6. getblockhashes timestamp lowtimestamp 获取时间戳内区块数哈希
 
-8. getblockheaders "hash" ( count verbose )
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getblockhashes 1530844335 1530840335`
 
-9. getchaintips ( count branchlen )
+7. getblockheader "hash" ( verbose ) 获取块头
 
-10. getdifficulty	以最小难度的倍数返回工作证明的难度
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getblockheader 00000d9ea5844233df87b3ee981b3db67dfc3dea78b8e46f9a67d36fcb4c9669`
 
-11. getmempoolinfo
+8. getblockheaders "hash" ( count verbose ) 获取所有块头
 
-12. getrawmempool ( verbose )
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getblockheaders 000000011226a8c93dbaad4f18be11e8f198167fd73a50b876247f4ee100635b 6`
 
-13. getspentinfo
+9. getchaintips ( count branchlen ) 获取块树中所有已知提示的信息
 
-14. gettxout "txid" n ( includemempool )
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getchaintips`
 
-15. gettxoutproof ["txid",...] ( blockhash )
+10. getdifficulty	获取区块的难度，以最小难度的倍数返回工作证明的难度
 
-16. gettxoutsetinfo
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getdifficulty`\
+`0.0001446541801175446`
 
-17. verifychain ( checklevel numblocks )
+11. getmempoolinfo 获取内存池活动状态的详细信息
 
-18. verifytxoutproof "proof"
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getmempoolinfo`\
+`{`\
+  `"size": 3,`\
+  `"bytes": 677,`\
+  `"usage": 3184,`\
+  `"maxmempool": 300000000,`\
+  `"mempoolminfee": 0.00000000`\
+`}`
+
+12. getrawmempool ( verbose ) 获取内存池原始交易
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getrawmempool`\
+`[`\
+  `"2be0e488bd22b65a6c9f05635ed886cdf4d2bf3a81d207cdf3c29c28e7772820", `\
+  `"dde4776439bb25e5b8fe244438a0f9ec652c42d699f0e9bd5f85f1600193715c", `\
+  `"35e6eaeb5f0e44b80334a988407529fb19a9742f18cca2d73b13ca1f6831bd62"`\
+`]`
+
+13. getspentinfo 获取交易信息
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getspentinfo '{"txid":"0437cd7f8525ceed2324359c2d0ba26006d92d856a9c20fa0241106ee5a597c9", "index": 0}'`
+
+14. gettxout "txid" "index" ( includemempool ) 查看txid这笔交易index输出的信息
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli gettxout d1babac0912189f72905a39e3f0528ee693cd3bc1f5636f2762c9dedb7c7215f 1`
+
+15. gettxoutproof ["txid",...] ( blockhash ) 返回一个十六进制编码证明，“txid”包含在一个块中
+
+（NOTE: By default this function only works sometimes. This is when there is anunspent output in the utxo for this transaction. To make it always work,you need to maintain a transaction index, using the -txindex command line option or specify the block in which the transaction is included in manually）
+
+16. gettxoutsetinfo 返回关于未用空的交易输出集的统计信息
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli gettxoutsetinfo`\
+`{`\
+  `"height": 33494,`\
+  `"bestblock": "00001665474fee06ccc7d478d9f3a675cb4c179d9b2f979c2cf1d1da6d074bdd",`\
+  `"transactions": 47545,`\
+  `"txouts": 106123,`\
+  `"bytes_serialized": 4474498,`\
+  `"hash_serialized": "c13a080852c41efa36bf23a303aa48b50ef0cc1814e1b56f8204c42bd26e815f",`\
+  `"total_amount": 305180774.42597480`\
+`}`
+
+17. verifychain ( checklevel numblocks ) 验证区块
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli verifychain`\
+`true`
+
+18. verifytxoutproof "proof" 验证交易打包是否进入块
 
 ***
 
@@ -137,10 +189,37 @@ updateclaim "txid" "value" amount
 
 
 ### **== Control ==**
-debug ( 0|1|addrman|alert|bench|coindb|db|lock|rand|rpc|selectcoins|mempool|mempoolrej|net|proxy|prune|http|libevent|tor|zmq|dash|privatesend|instantsend|masternode|spork|keepass|mnpayments|gobject )\
-getinfo 					可以获得区块总高度\
-help ( "command" )\
-stop
+1. debug 
+(0|1|addrman|alert|bench|coindb|db|lock|rand|rpc|selectcoins|mempool|mempoolrej|net|proxy|prune|http|libevent|tor|zmq|dash|privatesend|instantsend|masternode|spork|keepass|mnpayments|gobject )
+
+2. getinfo 查看ulord基本信息
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getinfo`\
+`{`\
+  `"version": 1000000,`\
+  `"protocolversion": 70206,`\
+  `"walletversion": 10100,`\
+  `"balance": 99999.99986440,`\
+  `"privatesend_balance": 0.00000000,`\
+  `"blocks": 33494,`\
+  `"timeoffset": 0,`\
+  `"connections": 1,`\
+  `"proxy": "",`\
+  `"difficulty": 0.0001446541801175446,`\
+  `"testnet": true,`\
+  `"keypoololdest": 1532672046,`\
+  `"keypoolsize": 101,`\
+  `"paytxfee": 0.00000000,`\
+  `"relayfee": 0.00010000,`\
+  `"errors": ""`\
+`}`
+
+3. help ( "command" ) 查看命令列表
+
+4. stop 停止挖矿
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli stop`\
+`Ulord Core server stopping`
 
 ***
 
