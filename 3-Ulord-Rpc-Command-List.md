@@ -1,3 +1,9 @@
+# Ulord Command Guide
+注意列示命令的地址不是正确的\
+命令参数说明：\
+addresses:值为钱包地址
+
+
 ### **== Claimtrie ==**
 abandonclaim "txid" "ulordaddress" "amount"\
 abandonsupport "txid" "ulordaddress" "amount"\
@@ -21,30 +27,109 @@ updateclaim "txid" "value" amount
 
 
 ### **== Addressindex ==**
-getaddressbalance\
-getaddressdeltas\
-getaddressmempool\
-getaddresstxids\
-getaddressutxos\
-== Blockchain ==\
-getbestblockhash				etc: getbestblockhash 1000\
-getblock "hash" ( verbose )			获得区块信息\
-getblockchaininfo				返回包含有关链处理的各种状态信息的对象\
-getblockcount					获得区块高度\
-getblockhash index\
-getblockhashes timestamp\
-getblockheader "hash" ( verbose )\
-getblockheaders "hash" ( count verbose )\
-getchaintips ( count branchlen )
-getdifficulty					以最小难度的倍数返回工作证明的难度\
-getmempoolinfo\
-getrawmempool ( verbose )\
-getspentinfo\
-gettxout "txid" n ( includemempool )\
-gettxoutproof ["txid",...] ( blockhash )\
-gettxoutsetinfo\
-verifychain ( checklevel numblocks )\
-verifytxoutproof "proof"
+1. getaddressbalance 获取指定地址余额
+
+`$ ./ulord-cli getaddressbalance '{"addresses": ["XwnLY9Tf7Zsef8gMGL2fhWA9ZmMjt4KPwg"]}'`
+
+2. getaddressdeltas 获取指定地址的备份地址
+
+`$ ./ulord-cli getaddressdeltas '{"addresses": ["XwnLY9Tf7Zsef8gMGL2fhWA9ZmMjt4KPwg"]}'`
+
+3. getaddressmempool 获取指定地址在内存池信息
+
+`$ ./ulord-cli getaddressmempool '{"addresses": ["XwnLY9Tf7Zsef8gMGL2fhWA9ZmMjt4KPwg"]}'`
+
+4. getaddresstxids 获取指定地址交易id
+
+`$ ./ulord-cli getaddresstxids '{"addresses": ["XwnLY9Tf7Zsef8gMGL2fhWA9ZmMjt4KPwg"]}'`
+
+5. getaddressutxos 获取指定地址未花费交易id
+
+`$ ./ulord-cli getaddressutxos '{"addresses": ["XwnLY9Tf7Zsef8gMGL2fhWA9ZmMjt4KPwg"]}'`
+
+
+***
+
+
+### **== Blockchain ==**
+1. getbestblockhash 获取最长链的哈希	
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getbestblockhash\
+00001665474fee06ccc7d478d9f3a675cb4c179d9b2f979c2cf1d1da6d074bdd` 
+
+2. getblock "hash" ( verbose )	获取有关链进度的详细信息
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getblock 00001665474fee06ccc7d478d9f3a675cb4c179d9b2f979c2cf1d1da6d074bdd`\
+`{`\
+  `"hash": "00001665474fee06ccc7d478d9f3a675cb4c179d9b2f979c2cf1d1da6d074bdd",`\
+  `"confirmations": 1,`\
+  `"size": 242,`\
+  `"height": 33494,`\
+  `"version": 536870912,`\
+  `"merkleroot": "90af41582cdc051a9ddcf9f691a7b461c60e335d7a3cf44cb06faf17d09d6839",`\
+  `"nameclaimroot": "0000000000000000000000000000000000000000000000000000000000000000",`\
+  `"tx": [`\
+    `"90af41582cdc051a9ddcf9f691a7b461c60e335d7a3cf44cb06faf17d09d6839"`\
+  `],`\
+  `"time": 1532744254,`\
+  `"mediantime": 1532742822,`\
+  `"nonce": "000051c15701fd05960041afa4f16e9c211c47e744c9ec61578cd6d04bb56d31",`\
+  `"bits": "1e1b00ef",`\
+  `"difficulty": 0.0001446541801175446,`\
+  `"chainwork": "0000000000000000000000000000000000000000000000000000000200e7650a",`\
+  `"previousblockhash": "00000c9ae18f1014fe6ed360873ab04a9e0b309fe2f07f6941f00a6141dc0b70"`\
+`}`
+
+
+3. getblockchaininfo 获取区块的信息
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getblockchaininfo`\
+`{`\
+  `"chain": "test",`\
+  `"blocks": 33494,`\
+  `"headers": 33494,`\
+  `"bestblockhash": "00001665474fee06ccc7d478d9f3a675cb4c179d9b2f979c2cf1d1da6d074bdd",`\
+  `"difficulty": 0.0001446541801175446,`\
+  `"mediantime": 1532742822,`\
+  `"verificationprogress": 1,`\
+  `"chainwork": "0000000000000000000000000000000000000000000000000000000200e7650a",`\
+  `"pruned": false,`\
+  `"softforks": [`\
+    `{`\
+      `"id": "bip34",`
+
+4. getblockcount 获得区块高度,即总的区块数
+
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getblockcount`\
+`33494`
+
+5. getblockhash index
+
+6. getblockhashes timestamp
+
+7. getblockheader "hash" ( verbose )
+
+8. getblockheaders "hash" ( count verbose )
+
+9. getchaintips ( count branchlen )
+
+10. getdifficulty	以最小难度的倍数返回工作证明的难度
+
+11. getmempoolinfo
+
+12. getrawmempool ( verbose )
+
+13. getspentinfo
+
+14. gettxout "txid" n ( includemempool )
+
+15. gettxoutproof ["txid",...] ( blockhash )
+
+16. gettxoutsetinfo
+
+17. verifychain ( checklevel numblocks )
+
+18. verifytxoutproof "proof"
 
 ***
 
