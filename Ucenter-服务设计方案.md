@@ -158,5 +158,3 @@ score --------分数 ---------------可以不用显示在注册界面 --------in
 
 
 
-
-[Return Home](https://github.com/UlordChain/UlordChain/wiki)
