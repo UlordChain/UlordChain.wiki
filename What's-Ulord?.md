@@ -8,5 +8,3 @@ Follow our website [Ulord](http://ulord.one/)
 
 
 
-
-[Return Home](https://github.com/UlordChain/UlordChain/wiki)
