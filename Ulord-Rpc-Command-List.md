@@ -85,7 +85,7 @@ masternode list			查看主节点列表和状态\
 masternode count		查看主节点数量\
 masternode current		查看下一个块将给哪个主节点发钱\
 masternode genkey		生成主节点私钥\
-masternode debug		查看主节点状态\	
+masternode debug		查看主节点状态\
 masternodebroadcast "command"...\
 masternodelist ( "mode" "filter" )\
 mnsync [status|next|reset]\
@@ -122,7 +122,7 @@ submitblock "hexdata" ( "jsonparametersobject" )
 addnode "node" "add|remove|onetry"\
 clearbanned					清除listbanned\
 disconnectnode "node" \
-getaddednodeinfo dummy ( "node" )		取得新增节点的信息\		
+getaddednodeinfo dummy ( "node" )		取得新增节点的信息\
 getconnectioncount				取得连接数量\
 getnettotals\
 getnetworkinfo\
