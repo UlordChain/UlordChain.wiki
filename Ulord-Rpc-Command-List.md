@@ -16,6 +16,9 @@ listnameclaims includesuppports activeonly minconf\
 supportclaim "name" "claimid" "amount"\
 updateclaim "txid" "value" amount
 
+***
+
+
 
 ### **== Addressindex ==**
 getaddressbalance\
@@ -43,6 +46,9 @@ gettxoutsetinfo\
 verifychain ( checklevel numblocks )\
 verifytxoutproof "proof"
 
+***
+
+
 
 
 ### **== Control ==**
@@ -50,6 +56,9 @@ debug ( 0|1|addrman|alert|bench|coindb|db|lock|rand|rpc|selectcoins|mempool|memp
 getinfo 					可以获得区块总高度\
 help ( "command" )\
 stop
+
+***
+
 
 
 ### **== Dash ==**
@@ -85,11 +94,17 @@ sentinelping version\
 spork <name> [<value>]\
 voteraw <masternode-tx-hash> <masternode-tx-index> <governance-hash> <vote-signal> [yes|no|abstain] <time> <vote-sig>
 
+***
+
+
 
 ### **== Generating ==**
 generate numblocks\
 getgenerate					判断是否在采矿\
 setgenerate generate ( genproclimit )
+
+
+***
 
 
 ### **== Mining ==**
@@ -98,6 +113,9 @@ getmininginfo					获得采矿信息\
 getnetworkhashps ( blocks height )\
 prioritisetransaction <txid> <priority delta> <fee delta>\
 submitblock "hexdata" ( "jsonparametersobject" )
+
+
+***
 
 
 ### **== Network ==**
@@ -115,6 +133,9 @@ setban "ip(/netmask)" "add|remove" (bantime) (absolute)\
 setnetworkactive true|false
 
 
+***
+
+
 ### **== Rawtransactions ==**
 createrawtransaction [{"txid":"id","vout":n},...] {"address":amount,"data":"hex",...} ( locktime )\
 decoderawtransaction "hexstring"\
@@ -125,6 +146,9 @@ sendrawtransaction "hexstring" ( allowhighfees instantsend )\
 signrawtransaction "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] ["privatekey1",...] sighashtype )
 
 
+***
+
+
 ### **== Util ==**
 createmultisig nrequired ["key",...]\
 estimatefee nblocks\
@@ -133,6 +157,9 @@ estimatesmartfee nblocks\
 estimatesmartpriority nblocks\
 validateaddress "dashaddress"\
 verifymessage "dashaddress" "signature" "message"
+
+
+***
 
 
 ### **== Wallet ==**
