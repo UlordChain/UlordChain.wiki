@@ -56,29 +56,49 @@ certificate---证书--------------validflag=1 有效----------------------------
 revser1-------保留----------------------------------------------------------------char(50)   DEFAULT NULL
 
 
+
 签证的原始消息大于64byte.   格式如下  \
 "addr1 。validdate 。 ulord founder issue"
 
-| ulord_master | CREATE TABLE `ulord_master` (\
-  `id_index` int(4) NOT NULL AUTO_INCREMENT,\
-  `addr` varchar(50) NOT NULL,\
-  `amount` bigint(20) DEFAULT '10000',\
-  `txid` varchar(100) NOT NULL,\
-  `outid` int(4) NOT NULL,\
-  `hostname` varchar(50) NOT NULL,\
-  `ip` varchar(50) NOT NULL,\
-  `validflag` int(11) NOT NULL DEFAULT '0',\
-  `validdate` bigint(20) DEFAULT '0',\
-  `certificate` varchar(50) DEFAULT NULL,\
-  `servertype` varchar(50) DEFAULT NULL,\
-  `revser1` varchar(50) DEFAULT NULL,\
-  `revser2` varchar(50) DEFAULT NULL,\
-  `revser3` varchar(50) DEFAULT NULL,\
-  PRIMARY KEY (`id_index`),\
-  UNIQUE KEY `hostname` (`hostname`),\
-  UNIQUE KEY `ip` (`ip`),\
-  UNIQUE KEY `coin` (`txid`,`outid`)\
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=latin1 |\
+| ulord_master | CREATE TABLE `ulord_master` (
+
+  `id_index` int(4) NOT NULL AUTO_INCREMENT,
+
+  `addr` varchar(50) NOT NULL,
+
+  `amount` bigint(20) DEFAULT '10000',
+
+  `txid` varchar(100) NOT NULL,
+
+  `outid` int(4) NOT NULL,
+
+  `hostname` varchar(50) NOT NULL,
+
+  `ip` varchar(50) NOT NULL,
+
+  `validflag` int(11) NOT NULL DEFAULT '0',
+
+  `validdate` bigint(20) DEFAULT '0',
+
+  `certificate` varchar(50) DEFAULT NULL,
+
+  `servertype` varchar(50) DEFAULT NULL,
+
+  `revser1` varchar(50) DEFAULT NULL,
+
+  `revser2` varchar(50) DEFAULT NULL,
+
+  `revser3` varchar(50) DEFAULT NULL,
+
+  PRIMARY KEY (`id_index`),
+
+  UNIQUE KEY `hostname` (`hostname`),
+
+  UNIQUE KEY `ip` (`ip`),
+
+  UNIQUE KEY `coin` (`txid`,`outid`)
+
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=latin1 |
 
 
 
@@ -106,19 +126,28 @@ ramsize ------内存大小 -----------可以不用显示在注册界面 --------
 score --------分数 ---------------可以不用显示在注册界面 --------int(11)   DEFAULT 0
 
 
-| ulord_score | CREATE TABLE `ulord_score` (\
-  `id_index` int(4) NOT NULL AUTO_INCREMENT,\
+| ulord_score | CREATE TABLE `ulord_score` (
+
+  `id_index` int(4) NOT NULL AUTO_INCREMENT,
+
    `uosname`   varchar(12) NOT NULL,
  
    `uospubkey`   varchar(50) NOT NULL,
  
-  `addr` varchar(50) NOT NULL,\
-  `disksize` int(11) NOT NULL DEFAULT '0',\
-  `netsize` int(11) NOT NULL DEFAULT '0',\
-  `cpusize` int(11) NOT NULL DEFAULT '0',\
-  `ramsize` int(11) NOT NULL DEFAULT '0',\
-  `score` int(11) NOT NULL DEFAULT '0',\
-   PRIMARY KEY (`id_index`),\
+  `addr` varchar(50) NOT NULL,
+
+  `disksize` int(11) NOT NULL DEFAULT '0',
+
+  `netsize` int(11) NOT NULL DEFAULT '0',
+
+  `cpusize` int(11) NOT NULL DEFAULT '0',
+
+  `ramsize` int(11) NOT NULL DEFAULT '0',
+
+  `score` int(11) NOT NULL DEFAULT '0',
+
+   PRIMARY KEY (`id_index`),
+
 ) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=latin1 |
 
 
