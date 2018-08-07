@@ -16,7 +16,7 @@
 ***
 
 1. [官网](http://ulord.one/)
-1. [区块链浏览器](https://explorer.ulord.one/)
+1. [区块链浏览器](http://47.52.78.108/)
 1. [Github](https://github.com/UlordChain)
 1. [Ulord 电报群](https://t.me/ulordone)
 1. [脸书](https://www.facebook.com/Ulord-225365864705246/?modal=composer)
