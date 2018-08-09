@@ -88,15 +88,15 @@ Ulord team brings together a large number of high-level R & D personnel led by m
 ***
 
 ## Technical features  
-AI algorithm-distributed super brain for content review and smart recommendations
-Master node building- build the world's largest distributed supercomputing center
-Multi-sidechain technology- The best solution for on-chain security and scalability
-Mixed consensus mechanism- the perfect combination of democracy and concentration
-Smart contract- refactor trust with code
-Incentive mechanism- Pandora's box subverts traditional Internet business models
-Instant payment-100,000 high concurrency processing capability
-Interplanetary domain name system- super search engine in distributed system
-Distributed storage - building a large-scale data storage system that supports content distribution applications
+AI algorithm-distributed super brain for content review and smart recommendations  
+Master node building- build the world's largest distributed supercomputing center  
+Multi-sidechain technology- The best solution for on-chain security and scalability  
+Mixed consensus mechanism- the perfect combination of democracy and concentration  
+Smart contract- refactor trust with code  
+Incentive mechanism- Pandora's box subverts traditional Internet business models  
+Instant payment-100,000 high concurrency processing capability  
+Interplanetary domain name system- super search engine in distributed system  
+Distributed storage - building a large-scale data storage system that supports content distribution applications  
 
 ***
 
