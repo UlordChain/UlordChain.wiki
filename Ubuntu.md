@@ -23,5 +23,6 @@ Configure and build
 ./configure  
 make -j(number of threads) 
 Run 
-cd src && ./ulordd -daemon  
-###You can use ./ulord-cli help  to obtain Ulord's commands.  
+cd src && ./ulordd -daemon   
+ 
+You can use ./ulord-cli help  to obtain Ulord's commands.  
