@@ -109,7 +109,26 @@ Distributed storage - building a large-scale data storage system that supports c
 ***
 
 ## Ulord consensus algorithm    
-Ulord combines PoW (Proof of Work) and PoS (Proof of Storage) as the consensus algorithm Cyptohello. Among them, PoW uses the CPU mining algorithm called Cryptohello algorithm, which uses multiple serial cryptographic primitive operation. With the features of computer architecture, it has the mining characteristics of permanent prevention of ASIC. PoS mechanism is to encourage more master nodes to join. By providing more storage space, it brings in revenue for their own, and provides massive distributed storage space for Ulord.
+Ulord combines PoW (Proof of Work) and PoS (Proof of Storage) as the consensus algorithm Cyptohello. Among them, PoW uses the CPU mining algorithm called Cryptohello algorithm, which uses multiple serial cryptographic primitive operation. With the features of computer architecture, it has the mining characteristics of permanent prevention of ASIC. PoS mechanism is to encourage more master nodes to join. By providing more storage space, it brings in revenue for their own, and provides massive distributed storage space for Ulord.  
+
+***
+
+## Ulord allocation  
+
+UlordToken is Ulord platform cryptocurrency, referred to as UT, with a total issue of 1 billion.  
+
+PoW+PoS: 60%, PoW motivates the miners to provide more CPU power for billing. PoS is rewarded to master nodes, and encourages more users to provide storage space for storing data on the Ulord platform.  
+
+Ulord team and early investors: 20%. For all the team Ulord members and early investors contribution awards. 10% of them is for the Genesis block and the R&D of the project in the previous stage; the remaining 10% is locked for 48 months to ensure the project can advance through superblocks unlocking UTs.  
+
+Community developers: 10%, for promoting the development of community ecology, and helping developers to carry out meaningful development plans. The lock period will not be temporarily set. The reward depends on code review and quality assessment of the development task as well as task process according to community vote.  
+
+Community operations and product promotion: 10%, to make the project in the market as soon as possible, 10% of the budget will be used as an early promotion fee through superblocks unlocking in 48 months . Ulord will try a new model of community autonomy, and all the expense are determined by community volunteers.  
+
+***
+
+
+
 
 
 
