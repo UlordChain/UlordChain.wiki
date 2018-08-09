@@ -127,6 +127,11 @@ Community operations and product promotion: 10%, to make the project in the mark
 
 ***
 
+*** The block generation rule  
+
+At present, the main chain generates block every 2.5 minutes, 576 ordinary blocks per day, about 205,056 blocks throughout the year, and each block has about 112 UTs, halved every 4 years.  
+Super block is generated every 17280 blocks, and contains about 4.16 million UTs, which are for the early development community operations and product promotion of Ulord team.  
+The main node system is introduced from the block height of 57600. The master node and the common block have the same generation time. In the first year, each block has 52 UTs. In the first eight years, the annual increase is 50%, and after eight years, it is halved every four years.  
 
 
 
