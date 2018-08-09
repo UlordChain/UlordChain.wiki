@@ -15,12 +15,12 @@ sudo apt-get install libzmq3-dev
 
 ### QT 5, for GUI  
 sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler    
- ### optional 
-sudo apt-get install libqrencode-dev 
+### optional  
+sudo apt-get install libqrencode-dev  
 Configure and build 
 
-./autogen.sh 
-./configure 
+./autogen.sh   
+./configure  
 make -j(number of threads) 
 Run 
 cd src && ./ulordd -daemon  
