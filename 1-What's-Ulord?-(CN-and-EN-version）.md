@@ -145,6 +145,9 @@ Ulord team has strong R & D foundation with 100 staffs, led by more than 10 PhDs
 First, the technical advantages. The technologies mentioned in the white paper is not packaging. In fact, it is the technology that we have completed R&D or is in research. There are many innovations, and we will continue to increase investment to promote these "invisible" work; second, it is easy to facilitate the grafting of more applications. At present, most of the public blockchain has a common problem that people do not know how to use it, or there is no large-scale application landing. The threshold is too high because of the lack of adaptability. Ulord is working on an easy-to-develop, full-functioned, plug-and-play solution. Third, to promote the Ulord based rapid application landing, we try our best to help other partners to promote their blockchain applications.
 
 
+Follow our website [Ulord](http://ulord.one/)
+
+
 
 
 
