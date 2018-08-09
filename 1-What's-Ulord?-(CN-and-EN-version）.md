@@ -127,7 +127,7 @@ Community operations and product promotion: 10%, to make the project in the mark
 
 ***
 
-*** The block generation rule    
+### The block generation rule    
 
 At present, the main chain generates block every 2.5 minutes, 576 ordinary blocks per day, about 205,056 blocks throughout the year, and each block has about 112 UTs, halved every 4 years.  
 
