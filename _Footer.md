@@ -1,8 +1,7 @@
-[Home](https://github.com/UlordChain/UlordChain/wiki)
-Building UlordChain
-Build on Ubuntu(16.04 LTS)
-git clone https://github.com/UlordChain/UlordChain.git
-Install dependency
+# Building UlordChain  
+Build on Ubuntu(16.04 LTS)  
+git clone https://github.com/UlordChain/UlordChain.git  
+Install dependency  
 
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils
 sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev
