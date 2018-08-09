@@ -1,8 +1,6 @@
-# Ulord project introduction  
-  Ulord项目介绍  
+#  Ulord项目介绍  
 
-## Ulord brief introduction  Ulord 简介
-Ulord is a P2P value transfer public blockchain. Through building its blockchain underlying architecture and digital resource distribution protocols, it enables third-party developers to explore their own applications over open-source agreements to form a complete ecology of blockchain technology and applications. Based on various rules and protocols created by Ulord, it loads various types of digital resource application scenarios including text, pictures, music, video and software, providing a direct docking platform for information creators and consumers.  
+## Ulord 简介
 Ulord（优壹）是一条点对点价值传递公链，通过搭建区块 链底层架构和数字资源分发协议，支持第三方开发商在其 开源协议之上构建自己的应用程序，基于优壹创建的各种规则和协议，嫁接包括文字、图片、音乐、视频、软件等 在内的各类数字资源应用场景，为信息创造者与消费者提 供直接的对接平台。
 
 ***
