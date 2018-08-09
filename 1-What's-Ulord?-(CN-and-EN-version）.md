@@ -32,7 +32,7 @@ Ulord团队汇聚了一大批高层次研发人才，由十余名博士领衔，
 
 
 ## Ulord共识算法：
-Ulord采用PoW(Proof of Work)和PoS(Proof of Stake)相结合的方式作为共识算法。其中，PoW采用CPU挖矿算法，通过采用多级串行密码学原语操作，同时结合计算机体系结构特征，具备永久防ASIC的挖矿特征。PoS机制主要是为了鼓励更多的主节点加入，通过提供更多的存储空间，在为自身带来收益同时，也为Ulord提供海量的分布式存储空间。
+Ulord采用PoW(Proof of Work)和PoS(Proof of Stake)相结合的方式作为共识算法Cryptohello。其中，PoW采用CPU挖矿算法，通过采用多级串行密码学原语操作，同时结合计算机体系结构特征，具备永久防ASIC的挖矿特征。PoS机制主要是为了鼓励更多的主节点加入，通过提供更多的存储空间，在为自身带来收益同时，也为Ulord提供海量的分布式存储空间。
 
 
 ***
@@ -107,6 +107,10 @@ Interplanetary domain name system- super search engine in distributed system
 Distributed storage - building a large-scale data storage system that supports content distribution applications  
 
 ***
+
+## Ulord consensus algorithm    
+Ulord combines PoW (Proof of Work) and PoS (Proof of Storage) as the consensus algorithm Cyptohello. Among them, PoW uses the CPU mining algorithm called Cryptohello algorithm, which uses multiple serial cryptographic primitive operation. With the features of computer architecture, it has the mining characteristics of permanent prevention of ASIC. PoS mechanism is to encourage more master nodes to join. By providing more storage space, it brings in revenue for their own, and provides massive distributed storage space for Ulord.
+
 
 
 
