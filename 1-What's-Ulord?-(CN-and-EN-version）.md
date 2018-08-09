@@ -85,5 +85,20 @@ Ulord is a P2P value transfer public blockchain. Through building its blockchain
 ## Ulord team  
 Ulord team brings together a large number of high-level R & D personnel led by more than 10 PhDs, with comprehensive blockchain technology application development capabilities. More than 50 excellent programmers and algorithm engineers in the technology development team have backgrounds in areas such as blockchain, cryptography, Internet information security, big data, cloud computing, artificial intelligence, finance, and management. There are senior scientists in cryptography and blockchain, and specialized blockchain project investors. In addition, Ulord team also maintains close cooperation with research institutes such as Windsor University in Canada, Manchester University in the UK, Wuhan University, Beihang University and Chinese Academy of Sciences to jointly develop key technologies in Ulord platform.
 
+***
+
+## Technical features  
+AI algorithm-distributed super brain for content review and smart recommendations
+Master node building- build the world's largest distributed supercomputing center
+Multi-sidechain technology- The best solution for on-chain security and scalability
+Mixed consensus mechanism- the perfect combination of democracy and concentration
+Smart contract- refactor trust with code
+Incentive mechanism- Pandora's box subverts traditional Internet business models
+Instant payment-100,000 high concurrency processing capability
+Interplanetary domain name system- super search engine in distributed system
+Distributed storage - building a large-scale data storage system that supports content distribution applications
+
+***
+
 
 
