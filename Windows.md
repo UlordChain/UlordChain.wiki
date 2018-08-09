@@ -1,8 +1,8 @@
 # ubuntu下编译win32或win64版  
-1.安装工具链  
+### 1.安装工具链  
 sudo apt-get install g++-mingw-w64-i686 mingw-w64-i686-dev g++-mingw-w64-x86-64 mingw-w64-x86-64-dev  
 
-2.生成可执行文件  
+### 2.生成可执行文件  
 32位： 
 
 cd depends  
