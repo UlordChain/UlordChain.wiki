@@ -78,5 +78,12 @@ Ulord本身具备强大的技术研发实力，团队成员近100名，技术骨
 
 Follow our website [Ulord](http://ulord.one/)
 
+#  Ulord Project Introduction  
+
+## Ulord brief introduction  
+Ulord is a P2P value transfer public blockchain. Through building its blockchain underlying architecture and digital resource distribution protocols, it enables third-party developers to explore their own applications over open-source agreements to form a complete ecology of blockchain technology and applications. Based on various rules and protocols created by Ulord, it loads various types of digital resource application scenarios including text, pictures, music, video and software, providing a direct docking platform for information creators and consumers.  
+## Ulord team  
+Ulord team brings together a large number of high-level R & D personnel led by more than 10 PhDs, with comprehensive blockchain technology application development capabilities. More than 50 excellent programmers and algorithm engineers in the technology development team have backgrounds in areas such as blockchain, cryptography, Internet information security, big data, cloud computing, artificial intelligence, finance, and management. There are senior scientists in cryptography and blockchain, and specialized blockchain project investors. In addition, Ulord team also maintains close cooperation with research institutes such as Windsor University in Canada, Manchester University in the UK, Wuhan University, Beihang University and Chinese Academy of Sciences to jointly develop key technologies in Ulord platform.
+
 
 
