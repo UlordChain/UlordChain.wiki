@@ -133,7 +133,17 @@ At present, the main chain generates block every 2.5 minutes, 576 ordinary block
 
 Super block is generated every 17280 blocks, and contains about 4.16 million UTs, which are for the early development community operations and product promotion of Ulord team.  
 
-The main node system is introduced from the block height of 57600. The master node and the common block have the same generation time. In the first year, each block has 52 UTs. In the first eight years, the annual increase is 50%, and after eight years, it is halved every four years.  
+The main node system is introduced from the block height of 57600. The master node and the common block have the same generation time. In the first year, each block has 52 UTs. In the first eight years, the annual increase is 50%, and after eight years, it is halved every four years. 
+
+***
+
+## Advantage  
+### 1. Team  
+Ulord team has strong R & D foundation with 100 staffs, led by more than 10 PhDs as technical experts. Ulord team maintains close cooperation with research institutes such as Windsor University in Canada, Manchester University in the UK, Wuhan University, National University of Defense Technology, Beihang University and Chinese Academy of Sciences. It has a number of core patented technologies, and the ability to quickly build upper-layer application services.  
+
+### 2. Compared with other public blockchains, the advantages of Ulord are mainly reflected in three aspects:  
+First, the technical advantages. The technologies mentioned in the white paper is not packaging. In fact, it is the technology that we have completed R&D or is in research. There are many innovations, and we will continue to increase investment to promote these "invisible" work; second, it is easy to facilitate the grafting of more applications. At present, most of the public blockchain has a common problem that people do not know how to use it, or there is no large-scale application landing. The threshold is too high because of the lack of adaptability. Ulord is working on an easy-to-develop, full-functioned, plug-and-play solution. Third, to promote the Ulord based rapid application landing, we try our best to help other partners to promote their blockchain applications.
+
 
 
 
