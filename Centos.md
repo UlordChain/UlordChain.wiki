@@ -1,3 +1,4 @@
+> _Feel free to copy & paste code below._
 # CentOS Build Notes
 Some notes on how to build Ulord Core in CentOS.
 
