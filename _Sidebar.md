@@ -9,7 +9,7 @@
 * [Docker](https://github.com/UlordChain/UlordChain/wiki/Docker)
 
 ## Command
-* [Ulord command](https://github.com/UlordChain/UlordChain/wiki/3-Ulord-Rpc-Command-List)
+* [Ulord command](https://github.com/UlordChain/UlordChain/wiki/Ulord-Rpc-Command-List)
 
 ## Others
 * [Usc side chain](https://github.com/UlordChain/UlordChain/wiki/usc%E4%BE%A7%E9%93%BE-user-guide)
