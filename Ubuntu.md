@@ -1,3 +1,4 @@
+> _Feel free to copy & paste code below._
 # Building UlordChain
 ### Build on Ubuntu(16.04 LTS)
 `git clone https://github.com/UlordChain/UlordChain.git`  
