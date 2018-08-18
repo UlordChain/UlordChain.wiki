@@ -17,10 +17,10 @@
 
 ***
 
-1. [官网](http://ulord.one/)
-1. [区块链浏览器](http://47.52.78.108/)
+1. [Official website](http://ulord.one/)
+1. [Blockchain browser](http://47.52.78.108/)
 1. [Github](https://github.com/UlordChain)
-1. [Ulord 电报群](https://t.me/ulordone)
-1. [脸书](https://www.facebook.com/Ulord-225365864705246)
-1. [推特](https://twitter.com/UlordChain)
+1. [Ulord telegraph group](https://t.me/ulordone)
+1. [Facebook](https://www.facebook.com/Ulord-225365864705246)
+1. [Twitter](https://twitter.com/UlordChain)
 1. [Slack](https://ulord.slack.com/)
