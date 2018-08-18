@@ -57,7 +57,7 @@ updateclaim "txid" "value" amount
 ### **== Blockchain ==**
 1. getbestblockhash 获取最长链的哈希	
 
-`wdb@ulord:~/UlordChain/src$ ./ulord-cli getbestblockhash\
+`wdb@ulord:~/UlordChain/src$ ./ulord-cli getbestblockhash
 00001665474fee06ccc7d478d9f3a675cb4c179d9b2f979c2cf1d1da6d074bdd` 
 
 2. getblock "hash" ( verbose )	获取有关链进度的详细信息
