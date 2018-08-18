@@ -82,11 +82,9 @@ java安装测试：\
 ***
 
 ### 五、检查USC是否已正常运行
-* 通过查看进程和端口占用来检查程序是否正常启动
-
-    $ ps -ef | grep usc.Start
-		
-    $ netstat -anp | grep 58585
+* 通过查看进程和端口占用来检查程序是否正常启动  
+    `$ ps -ef | grep usc.Start`  
+    `$ netstat -anp | grep 58585`
  
 * 发送rpc 请求检查usc网络
 如果安装了truffle，可通过truffle console连接usc网络输入rpc命令查看
