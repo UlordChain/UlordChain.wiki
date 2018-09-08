@@ -35,3 +35,6 @@ Run
 You can use **$ ./ulord-cli help**  to obtain Ulord's commands.
 
     $  ./ulord-cli help 
+
+ubuntu18.04  compile  refer to
+https://github.com/bitcoinxt/bitcoinxt/pull/399/commits/59c2f5038967a1c420092adaf4f7143fa7360e2a
